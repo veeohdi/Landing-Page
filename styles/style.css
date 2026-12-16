@@ -78,3 +78,29 @@ body {
     flex-direction: column;
     background-color: #E5E7EB;
 }
+
+.contenttwo .header {
+    align-self: center;
+    padding: 20px;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.photocards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding-bottom: 60px;
+}
+
+.photocards img {
+    width: 200px;
+    height: 200px;
+}
+
+.photocards .photocardtext {
+    width: 200px;
+    text-align: center;
+}
+
