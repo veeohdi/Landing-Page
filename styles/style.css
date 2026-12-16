@@ -32,7 +32,7 @@ body {
     color: #f9faf8c3;
 }
 
-                           /* HERO */
+                           /* CONTENT ONE - HERO */
 .contentone {
     display: flex;
     justify-content: space-between;
@@ -72,7 +72,7 @@ body {
     height: 200px;
 }
 
-                /* CONTENT TWO */
+                /* CONTENT TWO - PHOTOCARDS */
 .contenttwo {
     display: flex;
     flex-direction: column;
@@ -104,3 +104,25 @@ body {
     text-align: center;
 }
 
+      /* CONTENT THREE - QUOTE */
+.contentthree {
+    display: flex;
+    flex-direction: column;
+    background-color: #E5E7EB;
+    padding: 50px 150px;
+
+}
+
+.contentthree .quote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.contentthree .name {
+    align-self: flex-end;
+    font-weight: 600;
+}
+
+         /* CONTENT FOUR -  */
