@@ -1,9 +1,11 @@
 * {
-    background-color: #1F2937;
     /* I wish i could say i chose this font over the recommended roboto because I liked it, :-) */
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
+body {
+    background-color: #1F2937;
+}
                  /* HEADER */
 .header {
     display: flex;
@@ -62,10 +64,17 @@
     padding: 5px 20px 5px 20px;
     box-shadow: none;
     border: none;
-    border-radius: 8px;
+    border-radius: 8px ;
 }
 
 .contentone img {
     width: 500px;
     height: 200px;
+}
+
+                /* CONTENT TWO */
+.contenttwo {
+    display: flex;
+    flex-direction: column;
+    background-color: #E5E7EB;
 }
