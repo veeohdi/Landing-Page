@@ -126,3 +126,35 @@ body {
 }
 
          /* CONTENT FOUR -  */
+.contentfour {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    height: 200px;
+}
+
+.contentfour .wrapper {
+    background-color: #3882F6;
+    display: flex;
+    align-items: center;
+    padding: 30px 90px;
+    gap: 60px
+}
+
+.contentfour .four_text_one {
+    color: #F9FAF8;
+    font-weight: 600;
+}
+
+.contentfour .four_text_two {
+    color: #bccae6;
+}
+
+.four_button button {
+    color: #E5E7EB;
+    background-color: #3882F6;
+    padding: 5px 25px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 8px;
+}
