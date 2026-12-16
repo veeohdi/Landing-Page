@@ -1,0 +1,31 @@
+* {
+    background-color: #1F2937;
+    /* I wish i could say i chose this font over the recommended roboto because I liked it, :-) */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    /* I don't think putting a hard padding here is the best approach to this but well the spec only wanted it to look good on a monitor */
+    padding: 10px 100px 10px 100px;
+
+
+}
+
+.header .logo {
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+.header .links {
+    display:  flex;
+    gap: 10px;
+    
+}
+
+.links a {
+    text-decoration: none;
+    color: #f9faf8c3;
+    font-size: ;
+}
